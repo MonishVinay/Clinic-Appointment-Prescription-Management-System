@@ -1,2 +1,0 @@
-USE SimpleClinicDB;
-ALTER TABLE Doctors ADD COLUMN Password VARCHAR(50) NOT NULL DEFAULT 'doc123';
